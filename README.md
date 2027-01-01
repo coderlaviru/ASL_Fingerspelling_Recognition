@@ -27,6 +27,14 @@ The recognized letters are displayed in a Tkinter desktop interface, where users
 - SQLite database for saving recognized sentences.
 - Local webcam processing.
 
+## Dataset
+
+The dataset used for training and evaluating the ASL Fingerspelling Recognition model is publicly available on Kaggle.
+
+**Dataset Link:** [ASL Detection Dataset](https://www.kaggle.com/datasets/coderlaviru/asl-detection-dataset)
+
+The dataset contains images representing ASL alphabet hand gestures and was used for training and evaluating the gesture recognition model.
+
 ## Technology Stack
 
 | Technology | Purpose |
@@ -230,12 +238,6 @@ Make sure the trained model file `asl_model.joblib` is available in the expected
 - Human-computer interaction.
 - Assistive communication technology.
 
-## Acknowledgement
-
-Developed as an academic project for the Bachelor of Technology in Artificial Intelligence and Machine Learning at Jagannath University, Delhi-NCR.
-
-**Project Guide:** Asst. Prof. Mrs. Kajal Pawar
-
 ## Author
 
 **Lakshita**
@@ -244,6 +246,6 @@ GitHub: https://github.com/coderlaviru
 
 LinkedIn: https://www.linkedin.com/in/lakshitasharma0107/
 
----
+Dataset Link: [ASL Detection Dataset](https://www.kaggle.com/datasets/coderlaviru/asl-detection-dataset)---
 
 *This project is an academic prototype for static ASL fingerspelling recognition and is not a complete sign language translation system.*
